@@ -4,18 +4,19 @@ import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
 
 /**
- * The HTML entry lives under capacitor-web/, so keep every emitted JS/CSS
- * asset under that same directory. Capacitor packages capacitor-web as the
- * WebView document root.
+ * Build capacitor-web as the Vite root so index.html and every generated
+ * asset land directly inside Capacitor's webDir. This avoids broken
+ * ../capacitor-web/... URLs inside the Android WebView.
  */
 export default defineConfig({
-  base: "../",
+  root: resolve("capacitor-web"),
+  base: "./",
   build: {
-    outDir: "dist/android",
+    outDir: resolve("dist/android"),
     emptyOutDir: true,
-    assetsDir: "capacitor-web/assets",
+    assetsDir: "assets",
     rollupOptions: {
-      input: { index: resolve("capacitor-web/index.html") },
+      input: resolve("capacitor-web/index.html"),
     },
   },
   plugins: [tailwindcss(), react()],
