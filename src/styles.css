@@ -4,6 +4,10 @@
 @import "@fontsource/newsreader/latin-500.css";
 @import "tailwindcss";
 
+/* The Android Vite root is capacitor-web, while all JSX lives in ../src.
+   Explicitly scan this stylesheet directory so Tailwind emits the app utilities. */
+@source "./";
+
 @theme inline {
   --font-sans: "IBM Plex Sans", "Segoe UI", sans-serif;
   --font-serif: "Newsreader", Georgia, serif;
