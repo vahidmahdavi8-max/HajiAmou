@@ -25,40 +25,11 @@ jobs:
         with:
           persist-credentials: true
 
-      - name: Extract and replace repository with Meridian
-        shell: bash
+      - name: Verify imported Meridian source
         run: |
-          test -f meridian-message-bank-updated.zip || { echo "Upload meridian-message-bank-updated.zip to the repository root first."; exit 1; }
-          python - <<'PY'
-          from pathlib import Path
-          from zipfile import ZipFile
-          import shutil
-          archive = Path("meridian-message-bank-updated.zip")
-          target = Path("/tmp/meridian-import")
-          shutil.rmtree(target, ignore_errors=True)
-          target.mkdir(parents=True)
-          with ZipFile(archive) as z:
-              for item in z.infolist():
-                  p = Path(item.filename)
-                  if p.is_absolute() or ".." in p.parts:
-                      raise SystemExit(f"Unsafe archive path: {item.filename}")
-              z.extractall(target)
-          if not (target / "package.json").is_file() or not (target / "android/app/build.gradle").is_file():
-              raise SystemExit("The uploaded ZIP does not contain the expected Meridian project root.")
-          PY
-          rm -f /tmp/meridian-import/android/keystore.properties
-          rm -f /tmp/meridian-import/android/keystore/meridian-release.jks
-          rm -f /tmp/meridian-import/android/local.properties
-          printf '\n# Local Android signing and SDK files\n*.jks\n*.keystore\nkeystore.properties\nlocal.properties\n' >> /tmp/meridian-import/android/.gitignore
-          rsync -a --delete --exclude='/.git/' --exclude='/.github/workflows/' /tmp/meridian-import/ ./
-          rm -f meridian-message-bank-updated.zip
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A
-          if ! git diff --cached --quiet; then
-            git commit -m "Replace Pasture with Meridian Android app"
-            git push
-          fi
+          test -f package.json
+          test -f android/app/build.gradle
+          echo "Meridian source is already imported; continuing with the Android build."
 
       - name: Set up Node
         uses: actions/setup-node@v4
