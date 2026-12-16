@@ -12,6 +12,7 @@ on:
       - "capacitor-web/index.html"
       - "capacitor-web/generate-stub.ts"
       - "capacitor.config.ts"
+      - "src/styles.css"
       - "android/variables.gradle"
   workflow_dispatch:
 
