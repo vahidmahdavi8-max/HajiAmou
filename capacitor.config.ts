@@ -7,7 +7,7 @@ import type { CapacitorConfig } from "@capacitor/cli";
 const config: CapacitorConfig = {
   appId: "app.meridian.study",
   appName: "Meridian",
-  webDir: "dist/android",
+  webDir: "dist/android/capacitor-web",
   android: {
     backgroundColor: "#0e0f10",
     allowMixedContent: false,
