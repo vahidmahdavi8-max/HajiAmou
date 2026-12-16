@@ -8,6 +8,8 @@ on:
       - "meridian-message-bank-updated.zip"
       - ".github/workflows/import-meridian.yml"
       - "README.md"
+      - "vite.android.config.ts"
+      - "capacitor.config.ts"
   workflow_dispatch:
 
 permissions:
