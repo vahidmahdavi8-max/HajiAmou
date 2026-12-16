@@ -1,0 +1,2838 @@
+[
+  {
+    "id": "t001",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 20,
+    "short": false,
+    "text": "Twenty questions on one weak topic. Then read every explanation you missed. Stop there."
+  },
+  {
+    "id": "t002",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 40,
+    "short": false,
+    "text": "Do the questions before you reread the notes. The misses will tell you what the notes are for."
+  },
+  {
+    "id": "t003",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 70,
+    "short": true,
+    "text": "Twenty questions. One topic. Then the misses."
+  },
+  {
+    "id": "t004",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 95,
+    "short": true,
+    "text": "Sit down. Ten questions. Now."
+  },
+  {
+    "id": "t005",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 25,
+    "short": false,
+    "text": "Close the page and write what you remember. Then check. The gap is the lesson."
+  },
+  {
+    "id": "t006",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 50,
+    "short": false,
+    "text": "Keep an error list. Three lines per miss: the fact, the trap, and when you will see it again."
+  },
+  {
+    "id": "t007",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 80,
+    "short": true,
+    "text": "Review yesterday's misses before any new questions."
+  },
+  {
+    "id": "t008",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 15,
+    "short": false,
+    "text": "One system today. Finish the block you started before you open another."
+  },
+  {
+    "id": "t009",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 45,
+    "short": false,
+    "text": "Time the block. Untimed work is a different skill from the one the exam tests."
+  },
+  {
+    "id": "t010",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 75,
+    "short": true,
+    "text": "Forty questions, timed. Review takes as long as the block."
+  },
+  {
+    "id": "t011",
+    "category": "tactical",
+    "phases": "build,consolidate",
+    "tone": 30,
+    "short": false,
+    "text": "If a topic is weak, ten questions a day on it beats a heroic Saturday."
+  },
+  {
+    "id": "t012",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 55,
+    "short": false,
+    "text": "Say the answer before you click. The hesitation is information."
+  },
+  {
+    "id": "t013",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 85,
+    "short": true,
+    "text": "Name the answer out loud. Then commit."
+  },
+  {
+    "id": "t014",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 20,
+    "short": false,
+    "text": "When two choices look right, name the one finding that separates them."
+  },
+  {
+    "id": "t015",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 60,
+    "short": true,
+    "text": "Do not change an answer unless you can name the new fact."
+  },
+  {
+    "id": "t016",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 35,
+    "short": false,
+    "text": "Algorithms: cover the chart and redraw it from memory. Then look."
+  },
+  {
+    "id": "t017",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 40,
+    "short": false,
+    "text": "Images: name the diagnosis before you read the caption."
+  },
+  {
+    "id": "t018",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 25,
+    "short": false,
+    "text": "Ethics and numbers still show up. Ten of them today, so they are not a surprise later."
+  },
+  {
+    "id": "t019",
+    "category": "tactical",
+    "phases": "build",
+    "tone": 30,
+    "short": false,
+    "text": "First pass is for exposure. Second pass is for the misses. Do not blur the two."
+  },
+  {
+    "id": "t020",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 70,
+    "short": true,
+    "text": "Questions first. Reading only for what the questions expose."
+  },
+  {
+    "id": "t021",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 45,
+    "short": false,
+    "text": "If you are rereading, stop and write five questions you could be asked."
+  },
+  {
+    "id": "t022",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 15,
+    "short": false,
+    "text": "End the session by listing three facts you would hate to miss tomorrow."
+  },
+  {
+    "id": "t023",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 50,
+    "short": false,
+    "text": "Interleave two subjects in one hour. The friction is the point."
+  },
+  {
+    "id": "t024",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 80,
+    "short": true,
+    "text": "Mark it and move. Come back with a fresh read of the last line."
+  },
+  {
+    "id": "t025",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 35,
+    "short": false,
+    "text": "Do not open a new resource until the one you already use is finished."
+  },
+  {
+    "id": "t026",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 90,
+    "short": true,
+    "text": "No new resource. Finish the one you have."
+  },
+  {
+    "id": "t027",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 40,
+    "short": false,
+    "text": "After the block, sort the misses by system. Study the system, not the single fact."
+  },
+  {
+    "id": "t028",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 55,
+    "short": false,
+    "text": "If accuracy is under sixty percent, cut the volume in half and read every miss."
+  },
+  {
+    "id": "t029",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 75,
+    "short": true,
+    "text": "Accuracy under sixty. Half the questions. All the explanations."
+  },
+  {
+    "id": "t030",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 20,
+    "short": false,
+    "text": "One page of criteria, recalled from a blank sheet, beats another video."
+  },
+  {
+    "id": "t031",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 45,
+    "short": false,
+    "text": "Set the number of questions before you sit down. Hit it. Then you may stop."
+  },
+  {
+    "id": "t032",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 85,
+    "short": true,
+    "text": "Do the questions you have been avoiding."
+  },
+  {
+    "id": "t033",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 30,
+    "short": false,
+    "text": "After a miss, decide whether you lacked the fact or misread the stem. Fix the right one."
+  },
+  {
+    "id": "t034",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 40,
+    "short": false,
+    "text": "Build a one-page sheet of the things you personally mix up. Review that, not the textbook."
+  },
+  {
+    "id": "t035",
+    "category": "tactical",
+    "phases": "simulation,final",
+    "tone": 50,
+    "short": false,
+    "text": "One minute a question on the clock. Review untimed, and do not rush the review."
+  },
+  {
+    "id": "t036",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 25,
+    "short": false,
+    "text": "Do not study in the order of the table of contents. The exam will not."
+  },
+  {
+    "id": "t037",
+    "category": "tactical",
+    "phases": "consolidate,simulation",
+    "tone": 45,
+    "short": false,
+    "text": "Use a hard filter only after the basics are not still leaking."
+  },
+  {
+    "id": "t038",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 35,
+    "short": false,
+    "text": "Sleep on a topic you just learned. Look at it again in two days, not in two hours."
+  },
+  {
+    "id": "t039",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 60,
+    "short": true,
+    "text": "Stop when the misses stop making sense. Fatigue is not discipline."
+  },
+  {
+    "id": "t040",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 20,
+    "short": false,
+    "text": "Teach the concept in four sentences, as if to a colleague who is tired."
+  },
+  {
+    "id": "t041",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 20,
+    "short": false,
+    "text": "Write the answer in a blank note before you look at the choices. The note is the study."
+  },
+  {
+    "id": "t042",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 45,
+    "short": false,
+    "text": "If a stem is long, underline the actual question first. Then read the story against that question."
+  },
+  {
+    "id": "t043",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 65,
+    "short": true,
+    "text": "Underline the question. Then the story."
+  },
+  {
+    "id": "t044",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 30,
+    "short": false,
+    "text": "One error log, not five. The one you will actually open tomorrow."
+  },
+  {
+    "id": "t045",
+    "category": "tactical",
+    "phases": "build,consolidate",
+    "tone": 55,
+    "short": false,
+    "text": "After a block, pick the two misses you would hate to see again and put them at the top of tomorrow."
+  },
+  {
+    "id": "t046",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 80,
+    "short": true,
+    "text": "Two misses on tomorrow's list. Then stop adding."
+  },
+  {
+    "id": "t047",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 25,
+    "short": false,
+    "text": "Explain the answer to an empty room in four sentences. If you cannot, you do not have it yet."
+  },
+  {
+    "id": "t048",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 40,
+    "short": false,
+    "text": "Do not end a session on a miss you have not classified: missing fact, misread stem, or careless click."
+  },
+  {
+    "id": "t049",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 70,
+    "short": true,
+    "text": "Classify the miss. Then the next one."
+  },
+  {
+    "id": "t050",
+    "category": "tactical",
+    "phases": "simulation,final",
+    "tone": 35,
+    "short": false,
+    "text": "A full timed set once this week. Review it the same day, while the reasoning is still visible."
+  },
+  {
+    "id": "t051",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 50,
+    "short": false,
+    "text": "When you look up a fact, close the source and say it once from memory before you move on."
+  },
+  {
+    "id": "t052",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 15,
+    "short": false,
+    "text": "Keep the question count you promised. Stopping early trains a habit the exam will not allow."
+  },
+  {
+    "id": "t053",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 90,
+    "short": true,
+    "text": "Finish the number you set."
+  },
+  {
+    "id": "t054",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 40,
+    "short": false,
+    "text": "Mixed questions after a focused block. The exam will not stay inside one chapter."
+  },
+  {
+    "id": "t055",
+    "category": "tactical",
+    "phases": "final",
+    "tone": 60,
+    "short": false,
+    "text": "No new topics in the last week. Only the list of things you still mix up."
+  },
+  {
+    "id": "t056",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 25,
+    "short": false,
+    "text": "If two drugs sound alike, write both side by side with the one difference that the question will use."
+  },
+  {
+    "id": "t057",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 45,
+    "short": false,
+    "text": "Read the explanation of the answer you got right when you were unsure. Luck is not a method."
+  },
+  {
+    "id": "t058",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 75,
+    "short": true,
+    "text": "Unsure and correct still needs the explanation."
+  },
+  {
+    "id": "t059",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 30,
+    "short": false,
+    "text": "A 20-question set you finish is worth more than an 80-question set you abandon."
+  },
+  {
+    "id": "t060",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 55,
+    "short": false,
+    "text": "Start with the topic you have been postponing. Twenty minutes. Then the rest of the plan."
+  },
+  {
+    "id": "e001",
+    "category": "evidence",
+    "phases": "*",
+    "tone": 20,
+    "short": false,
+    "text": "Reading it again feels like learning. It is not. Close the page and recall it."
+  },
+  {
+    "id": "e002",
+    "category": "evidence",
+    "phases": "*",
+    "tone": 45,
+    "short": false,
+    "text": "Come back to a topic after a day, not after ten minutes. The gap is what makes it stick."
+  },
+  {
+    "id": "e003",
+    "category": "evidence",
+    "phases": "*",
+    "tone": 75,
+    "short": true,
+    "text": "Close the notes. Recall it. Then check."
+  },
+  {
+    "id": "e004",
+    "category": "evidence",
+    "phases": "*",
+    "tone": 95,
+    "short": true,
+    "text": "Stop rereading. Test yourself."
+  },
+  {
+    "id": "e005",
+    "category": "evidence",
+    "phases": "*",
+    "tone": 25,
+    "short": false,
+    "text": "Mix two subjects in one sitting. It feels worse. Recall is better later."
+  },
+  {
+    "id": "e006",
+    "category": "evidence",
+    "phases": "*",
+    "tone": 40,
+    "short": false,
+    "text": "Sleep is when the day's questions get filed. Cut the sleep and you cut the point of the work."
+  },
+  {
+    "id": "e007",
+    "category": "evidence",
+    "phases": "*",
+    "tone": 70,
+    "short": true,
+    "text": "Sleep on it. Review tomorrow, not in an hour."
+  },
+  {
+    "id": "e008",
+    "category": "evidence",
+    "phases": "*",
+    "tone": 30,
+    "short": false,
+    "text": "A short break after about fifty minutes beats grinding through a fog."
+  },
+  {
+    "id": "e009",
+    "category": "evidence",
+    "phases": "*",
+    "tone": 50,
+    "short": false,
+    "text": "Write the answer before you look. That effort is what makes it stay."
+  },
+  {
+    "id": "e010",
+    "category": "evidence",
+    "phases": "*",
+    "tone": 15,
+    "short": false,
+    "text": "Testing yourself is the study method. The notes are only the source."
+  },
+  {
+    "id": "e011",
+    "category": "evidence",
+    "phases": "*",
+    "tone": 60,
+    "short": false,
+    "text": "Cramming raises confidence faster than it raises what you can recall next week."
+  },
+  {
+    "id": "e012",
+    "category": "evidence",
+    "phases": "*",
+    "tone": 35,
+    "short": false,
+    "text": "If you only review what you already know, the weak topics stay weak."
+  },
+  {
+    "id": "e013",
+    "category": "evidence",
+    "phases": "*",
+    "tone": 45,
+    "short": false,
+    "text": "A walk the same day helps the studying. It is not a reward you have to earn first."
+  },
+  {
+    "id": "e014",
+    "category": "evidence",
+    "phases": "*",
+    "tone": 80,
+    "short": true,
+    "text": "Do not study from the bed. Sleep happens there."
+  },
+  {
+    "id": "e015",
+    "category": "evidence",
+    "phases": "*",
+    "tone": 25,
+    "short": false,
+    "text": "Look at the miss the next day, not only the same afternoon."
+  },
+  {
+    "id": "e016",
+    "category": "evidence",
+    "phases": "*",
+    "tone": 55,
+    "short": false,
+    "text": "Explain why the wrong options were wrong. Recognition of the right one is not enough."
+  },
+  {
+    "id": "e017",
+    "category": "evidence",
+    "phases": "*",
+    "tone": 20,
+    "short": false,
+    "text": "A little discomfort during practice means the work is real. Ease usually means you are rereading."
+  },
+  {
+    "id": "e018",
+    "category": "evidence",
+    "phases": "*",
+    "tone": 40,
+    "short": false,
+    "text": "Put the hard topic earlier, while you still have a clear head."
+  },
+  {
+    "id": "e019",
+    "category": "evidence",
+    "phases": "*",
+    "tone": 85,
+    "short": true,
+    "text": "Hard topic first. Not after you are already tired."
+  },
+  {
+    "id": "e020",
+    "category": "evidence",
+    "phases": "*",
+    "tone": 30,
+    "short": false,
+    "text": "Ten focused minutes beat an hour of glancing."
+  },
+  {
+    "id": "e021",
+    "category": "evidence",
+    "phases": "*",
+    "tone": 50,
+    "short": false,
+    "text": "The exam will not group questions by chapter. Practice should not either, once the basics are in."
+  },
+  {
+    "id": "e022",
+    "category": "evidence",
+    "phases": "*",
+    "tone": 35,
+    "short": false,
+    "text": "Review on a schedule, not when guilt shows up."
+  },
+  {
+    "id": "e023",
+    "category": "evidence",
+    "phases": "*",
+    "tone": 15,
+    "short": false,
+    "text": "Generating an answer, even a wrong one, teaches more than being shown the answer first."
+  },
+  {
+    "id": "e024",
+    "category": "evidence",
+    "phases": "*",
+    "tone": 65,
+    "short": true,
+    "text": "Guess first. Then read. Do not read first."
+  },
+  {
+    "id": "e025",
+    "category": "evidence",
+    "phases": "*",
+    "tone": 40,
+    "short": false,
+    "text": "Spacing the same fact across days beats one long pass you will not repeat."
+  },
+  {
+    "id": "e026",
+    "category": "evidence",
+    "phases": "*",
+    "tone": 55,
+    "short": false,
+    "text": "Switching topics feels inefficient. That feeling is not a good guide."
+  },
+  {
+    "id": "e027",
+    "category": "evidence",
+    "phases": "*",
+    "tone": 25,
+    "short": false,
+    "text": "Feedback should come after you have committed, not while you are still deciding."
+  },
+  {
+    "id": "e028",
+    "category": "evidence",
+    "phases": "*",
+    "tone": 70,
+    "short": true,
+    "text": "Commit, then look. Not the other way around."
+  },
+  {
+    "id": "e029",
+    "category": "evidence",
+    "phases": "*",
+    "tone": 30,
+    "short": false,
+    "text": "Redraw the pathway. Drawing it once from memory beats watching it three times."
+  },
+  {
+    "id": "e030",
+    "category": "evidence",
+    "phases": "*",
+    "tone": 45,
+    "short": false,
+    "text": "A concrete case sticks better than a list. Attach the fact to a patient you can picture."
+  },
+  {
+    "id": "e031",
+    "category": "evidence",
+    "phases": "*",
+    "tone": 20,
+    "short": false,
+    "text": "Massed practice feels smooth and fades. Spread practice feels clumsy and lasts."
+  },
+  {
+    "id": "e032",
+    "category": "evidence",
+    "phases": "*",
+    "tone": 80,
+    "short": true,
+    "text": "If it feels smooth, you are probably not learning."
+  },
+  {
+    "id": "e033",
+    "category": "evidence",
+    "phases": "*",
+    "tone": 35,
+    "short": false,
+    "text": "One night of poor sleep costs more recall than one evening of extra questions."
+  },
+  {
+    "id": "e034",
+    "category": "evidence",
+    "phases": "*",
+    "tone": 50,
+    "short": false,
+    "text": "Eat something with protein before a long block. A crash feels like a hard question."
+  },
+  {
+    "id": "e035",
+    "category": "evidence",
+    "phases": "*",
+    "tone": 15,
+    "short": false,
+    "text": "The testing effect is simple: trying to remember is the study session."
+  },
+  {
+    "id": "e036",
+    "category": "evidence",
+    "phases": "*",
+    "tone": 60,
+    "short": false,
+    "text": "Highlighting is a color. It is not a storage system."
+  },
+  {
+    "id": "e037",
+    "category": "evidence",
+    "phases": "*",
+    "tone": 40,
+    "short": false,
+    "text": "Interleaving two similar diagnoses is how you learn the difference, not by reading them on separate days."
+  },
+  {
+    "id": "e038",
+    "category": "evidence",
+    "phases": "*",
+    "tone": 25,
+    "short": false,
+    "text": "Rest between hard sets. The rest is part of the method, not a pause in it."
+  },
+  {
+    "id": "e039",
+    "category": "evidence",
+    "phases": "*",
+    "tone": 75,
+    "short": true,
+    "text": "Two subjects, one hour. Do not sort them into neat piles."
+  },
+  {
+    "id": "e040",
+    "category": "evidence",
+    "phases": "*",
+    "tone": 30,
+    "short": false,
+    "text": "If you cannot say it without the page, you do not have it yet. That is a useful finding."
+  },
+  {
+    "id": "e041",
+    "category": "evidence",
+    "phases": "*",
+    "tone": 20,
+    "short": false,
+    "text": "The feeling of fluency while rereading is not the same as being able to produce the answer."
+  },
+  {
+    "id": "e042",
+    "category": "evidence",
+    "phases": "*",
+    "tone": 40,
+    "short": false,
+    "text": "A fact you retrieve today and again in three days will outlast one you repeat five times this afternoon."
+  },
+  {
+    "id": "e043",
+    "category": "evidence",
+    "phases": "*",
+    "tone": 55,
+    "short": false,
+    "text": "Switching topics feels inefficient. That friction is part of why mixed practice holds."
+  },
+  {
+    "id": "e044",
+    "category": "evidence",
+    "phases": "*",
+    "tone": 30,
+    "short": false,
+    "text": "Write a question you might be asked before you highlight anything. The question is the study."
+  },
+  {
+    "id": "e045",
+    "category": "evidence",
+    "phases": "*",
+    "tone": 70,
+    "short": true,
+    "text": "Ask the question first. Then look."
+  },
+  {
+    "id": "e046",
+    "category": "evidence",
+    "phases": "*",
+    "tone": 25,
+    "short": false,
+    "text": "Sleep is when a lot of today's work becomes usable. A short night spends the session."
+  },
+  {
+    "id": "e047",
+    "category": "evidence",
+    "phases": "*",
+    "tone": 45,
+    "short": false,
+    "text": "A break that opens a new resource is not a break. Stand up, then come back to the same block."
+  },
+  {
+    "id": "e048",
+    "category": "evidence",
+    "phases": "*",
+    "tone": 35,
+    "short": false,
+    "text": "Explain why the wrong options are wrong. Naming the trap teaches more than nodding at the right one."
+  },
+  {
+    "id": "e049",
+    "category": "evidence",
+    "phases": "*",
+    "tone": 60,
+    "short": true,
+    "text": "Say why the other three are wrong."
+  },
+  {
+    "id": "e050",
+    "category": "evidence",
+    "phases": "*",
+    "tone": 20,
+    "short": false,
+    "text": "If a card is easy, see it less. If you miss it, see it soon. Do not rewrite it into a prettier sentence."
+  },
+  {
+    "id": "e051",
+    "category": "evidence",
+    "phases": "*",
+    "tone": 50,
+    "short": false,
+    "text": "Recognition from a list is weaker than saying the answer with the book closed."
+  },
+  {
+    "id": "e052",
+    "category": "evidence",
+    "phases": "*",
+    "tone": 40,
+    "short": false,
+    "text": "Cramming can lift tomorrow and empty next month. Know which exam date you are feeding."
+  },
+  {
+    "id": "e053",
+    "category": "evidence",
+    "phases": "*",
+    "tone": 75,
+    "short": true,
+    "text": "Closed book. Then check."
+  },
+  {
+    "id": "e054",
+    "category": "evidence",
+    "phases": "build",
+    "tone": 30,
+    "short": false,
+    "text": "Early forgetting is the spacing doing its job. Bring the fact back, do not replace the method."
+  },
+  {
+    "id": "e055",
+    "category": "evidence",
+    "phases": "*",
+    "tone": 45,
+    "short": false,
+    "text": "One worked example you can reproduce beats a page of examples you only recognized."
+  },
+  {
+    "id": "p001",
+    "category": "perspective",
+    "phases": "*",
+    "tone": 15,
+    "short": false,
+    "text": "You control the next block. You do not control the curve."
+  },
+  {
+    "id": "p002",
+    "category": "perspective",
+    "phases": "*",
+    "tone": 40,
+    "short": false,
+    "text": "Boredom is not a signal to stop. It is what repetition feels like."
+  },
+  {
+    "id": "p003",
+    "category": "perspective",
+    "phases": "*",
+    "tone": 25,
+    "short": false,
+    "text": "The patients are not in the room yet. The work still counts."
+  },
+  {
+    "id": "p004",
+    "category": "perspective",
+    "phases": "*",
+    "tone": 55,
+    "short": false,
+    "text": "Discipline here is ordinary: show up, do the number, review the misses."
+  },
+  {
+    "id": "p005",
+    "category": "perspective",
+    "phases": "*",
+    "tone": 30,
+    "short": false,
+    "text": "Comparing your day to someone else's account of theirs is a waste of a good hour."
+  },
+  {
+    "id": "p006",
+    "category": "perspective",
+    "phases": "*",
+    "tone": 45,
+    "short": false,
+    "text": "A bad block is data. It is not a verdict on the kind of doctor you will be."
+  },
+  {
+    "id": "p007",
+    "category": "perspective",
+    "phases": "*",
+    "tone": 20,
+    "short": false,
+    "text": "You already know how to work a long shift. This is a quieter version of that."
+  },
+  {
+    "id": "p008",
+    "category": "perspective",
+    "phases": "*",
+    "tone": 35,
+    "short": false,
+    "text": "The score is a gate. Walk through it. Then the job starts."
+  },
+  {
+    "id": "p009",
+    "category": "perspective",
+    "phases": "*",
+    "tone": 60,
+    "short": false,
+    "text": "Leave the result alone until you have done the work that could change it."
+  },
+  {
+    "id": "p010",
+    "category": "perspective",
+    "phases": "*",
+    "tone": 50,
+    "short": false,
+    "text": "Anxiety wants a new plan. You need the one you already wrote."
+  },
+  {
+    "id": "p011",
+    "category": "perspective",
+    "phases": "*",
+    "tone": 15,
+    "short": false,
+    "text": "Being a physician is a long practice of not knowing, and deciding anyway. This exam is a sample of that."
+  },
+  {
+    "id": "p012",
+    "category": "perspective",
+    "phases": "*",
+    "tone": 40,
+    "short": false,
+    "text": "Rest is a tactic. It is not a character flaw."
+  },
+  {
+    "id": "p013",
+    "category": "perspective",
+    "phases": "*",
+    "tone": 75,
+    "short": true,
+    "text": "Do not renegotiate the plan in the first ten minutes."
+  },
+  {
+    "id": "p014",
+    "category": "perspective",
+    "phases": "*",
+    "tone": 30,
+    "short": false,
+    "text": "The day is made of the blocks you finish, not the mood you brought in."
+  },
+  {
+    "id": "p015",
+    "category": "perspective",
+    "phases": "*",
+    "tone": 20,
+    "short": false,
+    "text": "You are building a way of working you will still need after the score is posted."
+  },
+  {
+    "id": "p016",
+    "category": "perspective",
+    "phases": "*",
+    "tone": 55,
+    "short": false,
+    "text": "Ambition does not sit the exam. The person who did the questions does."
+  },
+  {
+    "id": "p017",
+    "category": "perspective",
+    "phases": "*",
+    "tone": 25,
+    "short": false,
+    "text": "If it matters in five years, it can survive an honest night of sleep."
+  },
+  {
+    "id": "p018",
+    "category": "perspective",
+    "phases": "*",
+    "tone": 45,
+    "short": false,
+    "text": "Uncertainty during a question is normal. Read the stem again. Then commit."
+  },
+  {
+    "id": "p019",
+    "category": "perspective",
+    "phases": "*",
+    "tone": 35,
+    "short": false,
+    "text": "You do not need to feel ready. You need to be less unready than last month."
+  },
+  {
+    "id": "p020",
+    "category": "perspective",
+    "phases": "*",
+    "tone": 15,
+    "short": false,
+    "text": "The work is repetitive because memory is. That is not a personal failing."
+  },
+  {
+    "id": "p021",
+    "category": "perspective",
+    "phases": "*",
+    "tone": 50,
+    "short": false,
+    "text": "Other candidates are not the opponent. The forgotten fact is."
+  },
+  {
+    "id": "p022",
+    "category": "perspective",
+    "phases": "*",
+    "tone": 40,
+    "short": false,
+    "text": "{exam} will not ask how motivated you felt. It will ask what you can retrieve."
+  },
+  {
+    "id": "p023",
+    "category": "perspective",
+    "phases": "*",
+    "tone": 30,
+    "short": false,
+    "text": "The work in {specialty} is mostly ordinary decisions made correctly. This block is one of them."
+  },
+  {
+    "id": "p024",
+    "category": "perspective",
+    "phases": "*",
+    "tone": 65,
+    "short": true,
+    "text": "Feelings are allowed. They do not get a vote on whether the block happens."
+  },
+  {
+    "id": "p025",
+    "category": "perspective",
+    "phases": "*",
+    "tone": 20,
+    "short": false,
+    "text": "You have {days} days. That is enough for a plan, and not enough for a new personality."
+  },
+  {
+    "id": "p026",
+    "category": "perspective",
+    "phases": "*",
+    "tone": 45,
+    "short": false,
+    "text": "A missed day is a missed day. The next one is still available. Do not turn it into a story."
+  },
+  {
+    "id": "p027",
+    "category": "perspective",
+    "phases": "*",
+    "tone": 55,
+    "short": false,
+    "text": "Prestige will not recall the criteria for you. Repetition might."
+  },
+  {
+    "id": "p028",
+    "category": "perspective",
+    "phases": "*",
+    "tone": 15,
+    "short": false,
+    "text": "You are allowed to find this dull. Dull is compatible with doing it well."
+  },
+  {
+    "id": "p029",
+    "category": "perspective",
+    "phases": "*",
+    "tone": 70,
+    "short": true,
+    "text": "It can be dull. Do the block anyway."
+  },
+  {
+    "id": "p030",
+    "category": "perspective",
+    "phases": "*",
+    "tone": 35,
+    "short": false,
+    "text": "The exam samples your knowledge. It does not sum up your training."
+  },
+  {
+    "id": "p031",
+    "category": "perspective",
+    "phases": "*",
+    "tone": 25,
+    "short": false,
+    "text": "Future patients will not know which evenings you studied. They will meet the result of them."
+  },
+  {
+    "id": "p032",
+    "category": "perspective",
+    "phases": "*",
+    "tone": 50,
+    "short": false,
+    "text": "Do not wait to feel like a serious candidate. Serious is a set of actions."
+  },
+  {
+    "id": "p033",
+    "category": "perspective",
+    "phases": "*",
+    "tone": 40,
+    "short": false,
+    "text": "One ordinary day, repeated, is the whole method. There is no hidden version."
+  },
+  {
+    "id": "p034",
+    "category": "perspective",
+    "phases": "*",
+    "tone": 60,
+    "short": false,
+    "text": "You cannot borrow tomorrow's attention. Use the hour you have."
+  },
+  {
+    "id": "p035",
+    "category": "perspective",
+    "phases": "*",
+    "tone": 20,
+    "short": false,
+    "text": "Shame is a poor tutor. A smaller task is a better one."
+  },
+  {
+    "id": "p036",
+    "category": "perspective",
+    "phases": "*",
+    "tone": 80,
+    "short": true,
+    "text": "Smaller task. Same standard. Start."
+  },
+  {
+    "id": "p037",
+    "category": "perspective",
+    "phases": "*",
+    "tone": 30,
+    "short": false,
+    "text": "The point of the months is not to become someone who loves question banks."
+  },
+  {
+    "id": "p038",
+    "category": "perspective",
+    "phases": "*",
+    "tone": 45,
+    "short": false,
+    "text": "Holding a standard and holding a grudge against yourself are different jobs. Do the first."
+  },
+  {
+    "id": "p039",
+    "category": "perspective",
+    "phases": "*",
+    "tone": 15,
+    "short": false,
+    "text": "Quiet consistency is less visible than a crisis of effort, and it scores better."
+  },
+  {
+    "id": "p040",
+    "category": "perspective",
+    "phases": "*",
+    "tone": 55,
+    "short": false,
+    "text": "You will not remember the mood of this afternoon. You might remember the fact."
+  },
+  {
+    "id": "p041",
+    "category": "perspective",
+    "phases": "*",
+    "tone": 20,
+    "short": false,
+    "text": "{days} days is enough for specific work and not enough for a vague intention."
+  },
+  {
+    "id": "p042",
+    "category": "perspective",
+    "phases": "*",
+    "tone": 35,
+    "short": false,
+    "text": "The career you want is built from ordinary blocks, not from a mood."
+  },
+  {
+    "id": "p043",
+    "category": "perspective",
+    "phases": "*",
+    "tone": 50,
+    "short": false,
+    "text": "{exam} will not know how hard the month felt. It will know what you can answer."
+  },
+  {
+    "id": "p044",
+    "category": "perspective",
+    "phases": "*",
+    "tone": 25,
+    "short": false,
+    "text": "Discipline here is a calendar and a finished set. It does not require a speech."
+  },
+  {
+    "id": "p045",
+    "category": "perspective",
+    "phases": "*",
+    "tone": 40,
+    "short": false,
+    "text": "You are training the judgment you will use when someone is actually in front of you."
+  },
+  {
+    "id": "p046",
+    "category": "perspective",
+    "phases": "*",
+    "tone": 15,
+    "short": false,
+    "text": "A mediocre day you finished still counts. An ideal day you postponed does not."
+  },
+  {
+    "id": "p047",
+    "category": "perspective",
+    "phases": "*",
+    "tone": 60,
+    "short": true,
+    "text": "Do the block. The meaning can wait."
+  },
+  {
+    "id": "p048",
+    "category": "perspective",
+    "phases": "*",
+    "tone": 30,
+    "short": false,
+    "text": "{specialty} is the point. The question bank is the tool, not the identity."
+  },
+  {
+    "id": "p049",
+    "category": "perspective",
+    "phases": "final",
+    "tone": 45,
+    "short": false,
+    "text": "The last stretch is not the time to become a different student. Keep the method that already works."
+  },
+  {
+    "id": "p050",
+    "category": "perspective",
+    "phases": "*",
+    "tone": 25,
+    "short": false,
+    "text": "Compare yourself to yesterday's misses, not to someone else's schedule."
+  },
+  {
+    "id": "p051",
+    "category": "perspective",
+    "phases": "*",
+    "tone": 55,
+    "short": false,
+    "text": "Wanting a high score is not a plan. The next twenty questions are."
+  },
+  {
+    "id": "p052",
+    "category": "perspective",
+    "phases": "*",
+    "tone": 35,
+    "short": false,
+    "text": "You can respect the exam without treating a bad block as a verdict on the career."
+  },
+  {
+    "id": "p053",
+    "category": "perspective",
+    "phases": "*",
+    "tone": 70,
+    "short": true,
+    "text": "One block. Then reassess."
+  },
+  {
+    "id": "p054",
+    "category": "perspective",
+    "phases": "*",
+    "tone": 20,
+    "short": false,
+    "text": "The long payoff is real, and it is paid in reviewed misses, not in hours spent looking busy."
+  },
+  {
+    "id": "p055",
+    "category": "perspective",
+    "phases": "simulation",
+    "tone": 40,
+    "short": false,
+    "text": "A practice score is a measurement. Use it to choose the next topic, then put the number down."
+  },
+  {
+    "id": "r001",
+    "category": "recovery",
+    "phases": "*",
+    "tone": 15,
+    "short": false,
+    "text": "Set a lights-out time and keep it. The morning block depends on it."
+  },
+  {
+    "id": "r002",
+    "category": "recovery",
+    "phases": "*",
+    "tone": 40,
+    "short": false,
+    "text": "Eat a real meal before the long block. Coffee is not the meal."
+  },
+  {
+    "id": "r003",
+    "category": "recovery",
+    "phases": "*",
+    "tone": 70,
+    "short": true,
+    "text": "Eat. Then start. Not the reverse."
+  },
+  {
+    "id": "r004",
+    "category": "recovery",
+    "phases": "*",
+    "tone": 25,
+    "short": false,
+    "text": "Ten minutes outside, even a slow walk. Eyes off the screen."
+  },
+  {
+    "id": "r005",
+    "category": "recovery",
+    "phases": "*",
+    "tone": 55,
+    "short": false,
+    "text": "If you are irritable with the questions, the next useful move is often to stop."
+  },
+  {
+    "id": "r006",
+    "category": "recovery",
+    "phases": "*",
+    "tone": 85,
+    "short": true,
+    "text": "Irritable. Stop. Water. Ten minutes away from the desk."
+  },
+  {
+    "id": "r007",
+    "category": "recovery",
+    "phases": "*",
+    "tone": 20,
+    "short": false,
+    "text": "Drink water through the block. Thirst shows up as fog."
+  },
+  {
+    "id": "r008",
+    "category": "recovery",
+    "phases": "*",
+    "tone": 45,
+    "short": false,
+    "text": "A twenty-minute nap, if you need one. Not two hours, which steals the night."
+  },
+  {
+    "id": "r009",
+    "category": "recovery",
+    "phases": "*",
+    "tone": 30,
+    "short": false,
+    "text": "Stand up between sets. Neck, shoulders, a glass of water. Then sit again."
+  },
+  {
+    "id": "r010",
+    "category": "recovery",
+    "phases": "*",
+    "tone": 60,
+    "short": true,
+    "text": "Stand up. Look at something far away. Then the next set."
+  },
+  {
+    "id": "r011",
+    "category": "recovery",
+    "phases": "*",
+    "tone": 15,
+    "short": false,
+    "text": "An all-nighter is a loan with a bad rate. It comes out of tomorrow's accuracy."
+  },
+  {
+    "id": "r012",
+    "category": "recovery",
+    "phases": "*",
+    "tone": 90,
+    "short": true,
+    "text": "No all-nighter. Close it."
+  },
+  {
+    "id": "r013",
+    "category": "recovery",
+    "phases": "*",
+    "tone": 35,
+    "short": false,
+    "text": "Morning light within an hour of waking. It anchors the sleep you need tonight."
+  },
+  {
+    "id": "r014",
+    "category": "recovery",
+    "phases": "*",
+    "tone": 50,
+    "short": false,
+    "text": "Alcohol and a late screen both tax the sleep that stores the day. Pick the questions instead."
+  },
+  {
+    "id": "r015",
+    "category": "recovery",
+    "phases": "*",
+    "tone": 25,
+    "short": false,
+    "text": "If you are getting sick, one light block at most. The rest is rest."
+  },
+  {
+    "id": "r016",
+    "category": "recovery",
+    "phases": "*",
+    "tone": 75,
+    "short": true,
+    "text": "Sick. One short review, or none. Then stop."
+  },
+  {
+    "id": "r017",
+    "category": "recovery",
+    "phases": "*",
+    "tone": 40,
+    "short": false,
+    "text": "A brief conversation with a real person is not a wasted half hour."
+  },
+  {
+    "id": "r018",
+    "category": "recovery",
+    "phases": "*",
+    "tone": 20,
+    "short": false,
+    "text": "Move your body today. It does not have to be a workout to count."
+  },
+  {
+    "id": "r019",
+    "category": "recovery",
+    "phases": "*",
+    "tone": 55,
+    "short": false,
+    "text": "If the last hour produced only rereading and yawning, end the session."
+  },
+  {
+    "id": "r020",
+    "category": "recovery",
+    "phases": "*",
+    "tone": 80,
+    "short": true,
+    "text": "Yawning through the page. End the session."
+  },
+  {
+    "id": "r021",
+    "category": "recovery",
+    "phases": "final",
+    "tone": 15,
+    "short": false,
+    "text": "This week, protect the sleep window harder than the question count."
+  },
+  {
+    "id": "r022",
+    "category": "recovery",
+    "phases": "final",
+    "tone": 45,
+    "short": false,
+    "text": "Same breakfast you will eat on exam morning, once this week. No experiments on the day."
+  },
+  {
+    "id": "r023",
+    "category": "recovery",
+    "phases": "final",
+    "tone": 70,
+    "short": true,
+    "text": "Bed at the usual time. The extra hour of questions is not worth it."
+  },
+  {
+    "id": "r024",
+    "category": "recovery",
+    "phases": "*",
+    "tone": 30,
+    "short": false,
+    "text": "Caffeine after mid-afternoon often costs the night. Put a clock on it."
+  },
+  {
+    "id": "r025",
+    "category": "recovery",
+    "phases": "*",
+    "tone": 65,
+    "short": true,
+    "text": "No caffeine after mid-afternoon."
+  },
+  {
+    "id": "r026",
+    "category": "recovery",
+    "phases": "*",
+    "tone": 20,
+    "short": false,
+    "text": "Hunger, pain, and a full bladder all masquerade as difficult questions. Handle them first."
+  },
+  {
+    "id": "r027",
+    "category": "recovery",
+    "phases": "*",
+    "tone": 50,
+    "short": false,
+    "text": "Stretch the hands and the jaw. You have been clenched at a screen."
+  },
+  {
+    "id": "r028",
+    "category": "recovery",
+    "phases": "*",
+    "tone": 35,
+    "short": false,
+    "text": "A day with fewer questions and a full night's sleep can beat a long day you do not recover from."
+  },
+  {
+    "id": "r029",
+    "category": "recovery",
+    "phases": "*",
+    "tone": 40,
+    "short": false,
+    "text": "If you have already done a full day, the evening is for a short review or nothing."
+  },
+  {
+    "id": "r030",
+    "category": "recovery",
+    "phases": "*",
+    "tone": 85,
+    "short": true,
+    "text": "You already worked. Evening is short, or it is off."
+  },
+  {
+    "id": "r031",
+    "category": "recovery",
+    "phases": "*",
+    "tone": 15,
+    "short": false,
+    "text": "Leave the desk for the meal. Eating over the keyboard is not efficiency."
+  },
+  {
+    "id": "r032",
+    "category": "recovery",
+    "phases": "*",
+    "tone": 55,
+    "short": false,
+    "text": "Eyes: twenty seconds on something distant, a few times an hour. It keeps the next block usable."
+  },
+  {
+    "id": "r033",
+    "category": "recovery",
+    "phases": "*",
+    "tone": 25,
+    "short": false,
+    "text": "A low mood after a bad set is common. Food and a walk, then decide whether to continue."
+  },
+  {
+    "id": "r034",
+    "category": "recovery",
+    "phases": "*",
+    "tone": 45,
+    "short": false,
+    "text": "Do not use the bed as a second study. You will need it to work later."
+  },
+  {
+    "id": "r035",
+    "category": "recovery",
+    "phases": "*",
+    "tone": 30,
+    "short": false,
+    "text": "Schedule the off-time the way you schedule the block, or the block will take it."
+  },
+  {
+    "id": "r036",
+    "category": "recovery",
+    "phases": "*",
+    "tone": 70,
+    "short": true,
+    "text": "Put the stop time in the day before you start."
+  },
+  {
+    "id": "r037",
+    "category": "recovery",
+    "phases": "*",
+    "tone": 20,
+    "short": false,
+    "text": "If your head hurts, that is a physiological fact. Water, dark, stop. Heroics can wait."
+  },
+  {
+    "id": "r038",
+    "category": "recovery",
+    "phases": "*",
+    "tone": 60,
+    "short": true,
+    "text": "Headache. Stop. Water. Dark."
+  },
+  {
+    "id": "r039",
+    "category": "recovery",
+    "phases": "simulation",
+    "tone": 35,
+    "short": false,
+    "text": "Practice the break the way you will take it: stand, eat, no new facts."
+  },
+  {
+    "id": "r040",
+    "category": "recovery",
+    "phases": "*",
+    "tone": 40,
+    "short": false,
+    "text": "Social plans you already made can stay. Cancelling every life is not a study strategy."
+  },
+  {
+    "id": "r041",
+    "category": "recovery",
+    "phases": "*",
+    "tone": 15,
+    "short": false,
+    "text": "A tired score is a lower score. Rest is not the opposite of seriousness."
+  },
+  {
+    "id": "r042",
+    "category": "recovery",
+    "phases": "*",
+    "tone": 15,
+    "short": false,
+    "text": "Sleep is part of the method. A late night can erase the block you just finished."
+  },
+  {
+    "id": "r043",
+    "category": "recovery",
+    "phases": "*",
+    "tone": 40,
+    "short": false,
+    "text": "Eat before you decide the material is impossible. Hunger makes every stem feel harder."
+  },
+  {
+    "id": "r044",
+    "category": "recovery",
+    "phases": "*",
+    "tone": 55,
+    "short": false,
+    "text": "If you have been sitting for two hours, stand up before you decide you are slow."
+  },
+  {
+    "id": "r045",
+    "category": "recovery",
+    "phases": "*",
+    "tone": 25,
+    "short": false,
+    "text": "A short walk restores the next block better than another tab."
+  },
+  {
+    "id": "r046",
+    "category": "recovery",
+    "phases": "*",
+    "tone": 70,
+    "short": true,
+    "text": "Stand up. Water. Then decide."
+  },
+  {
+    "id": "r047",
+    "category": "recovery",
+    "phases": "*",
+    "tone": 30,
+    "short": false,
+    "text": "Caffeine late in the day borrows tomorrow morning. Decide whether the loan is worth it."
+  },
+  {
+    "id": "r048",
+    "category": "recovery",
+    "phases": "*",
+    "tone": 45,
+    "short": false,
+    "text": "Look away from the screen between blocks. The next stem will still be there."
+  },
+  {
+    "id": "r049",
+    "category": "recovery",
+    "phases": "*",
+    "tone": 20,
+    "short": false,
+    "text": "If the last ten questions collapsed, that was fatigue. Stop. Do not add a second block to prove otherwise."
+  },
+  {
+    "id": "r050",
+    "category": "recovery",
+    "phases": "*",
+    "tone": 60,
+    "short": true,
+    "text": "Last ten collapsed. Stop."
+  },
+  {
+    "id": "r051",
+    "category": "recovery",
+    "phases": "*",
+    "tone": 35,
+    "short": false,
+    "text": "One evening this week with no questions. The other evenings will go better."
+  },
+  {
+    "id": "r052",
+    "category": "recovery",
+    "phases": "final",
+    "tone": 50,
+    "short": false,
+    "text": "The night before is for sleep and a normal meal. Not for a new topic."
+  },
+  {
+    "id": "r053",
+    "category": "recovery",
+    "phases": "*",
+    "tone": 25,
+    "short": false,
+    "text": "Movement can be ordinary: stairs, a loop outside, ten minutes."
+  },
+  {
+    "id": "r054",
+    "category": "recovery",
+    "phases": "*",
+    "tone": 40,
+    "short": false,
+    "text": "A real meal beats grazing through a video you are not watching."
+  },
+  {
+    "id": "r055",
+    "category": "recovery",
+    "phases": "*",
+    "tone": 80,
+    "short": true,
+    "text": "Eat. Then judge the block."
+  },
+  {
+    "id": "r056",
+    "category": "recovery",
+    "phases": "*",
+    "tone": 30,
+    "short": false,
+    "text": "Eyes, neck, and a glass of water are not a reward. They are how the next hour stays usable."
+  },
+  {
+    "id": "h001",
+    "category": "humor",
+    "phases": "*",
+    "tone": 35,
+    "short": false,
+    "text": "The question bank does not grade effort."
+  },
+  {
+    "id": "h002",
+    "category": "humor",
+    "phases": "*",
+    "tone": 45,
+    "short": false,
+    "text": "Highlighting the page yellow does not move it into memory."
+  },
+  {
+    "id": "h003",
+    "category": "humor",
+    "phases": "*",
+    "tone": 40,
+    "short": false,
+    "text": "A new PDF is not a plan. It is a PDF."
+  },
+  {
+    "id": "h004",
+    "category": "humor",
+    "phases": "*",
+    "tone": 55,
+    "short": false,
+    "text": "You cannot feel your way through biostatistics."
+  },
+  {
+    "id": "h005",
+    "category": "humor",
+    "phases": "*",
+    "tone": 30,
+    "short": false,
+    "text": "Opening fourteen tabs is shopping. Closing them is closer to studying."
+  },
+  {
+    "id": "h006",
+    "category": "humor",
+    "phases": "*",
+    "tone": 50,
+    "short": false,
+    "text": "The explanation was available the whole time. It still has to be read."
+  },
+  {
+    "id": "h007",
+    "category": "humor",
+    "phases": "*",
+    "tone": 25,
+    "short": false,
+    "text": "Future you is not on the schedule for this exam."
+  },
+  {
+    "id": "h008",
+    "category": "humor",
+    "phases": "*",
+    "tone": 60,
+    "short": false,
+    "text": "Confidence is not a substitute for the mechanism."
+  },
+  {
+    "id": "h009",
+    "category": "humor",
+    "phases": "*",
+    "tone": 35,
+    "short": false,
+    "text": "If the notes are beautiful, check whether you can recall them."
+  },
+  {
+    "id": "h010",
+    "category": "humor",
+    "phases": "*",
+    "tone": 45,
+    "short": false,
+    "text": "Caffeine does not know the material either."
+  },
+  {
+    "id": "h011",
+    "category": "humor",
+    "phases": "*",
+    "tone": 20,
+    "short": false,
+    "text": "Rereading is comfortable. That is the problem, not the proof."
+  },
+  {
+    "id": "h012",
+    "category": "humor",
+    "phases": "*",
+    "tone": 55,
+    "short": false,
+    "text": "The exam has not heard of your potential."
+  },
+  {
+    "id": "h013",
+    "category": "humor",
+    "phases": "*",
+    "tone": 40,
+    "short": false,
+    "text": "Cards you never review are souvenirs."
+  },
+  {
+    "id": "h014",
+    "category": "humor",
+    "phases": "*",
+    "tone": 30,
+    "short": false,
+    "text": "\"I know this\" is a hypothesis. The question is the test."
+  },
+  {
+    "id": "h015",
+    "category": "humor",
+    "phases": "*",
+    "tone": 50,
+    "short": false,
+    "text": "Sleep deprivation is not a tradition. It is just being tired."
+  },
+  {
+    "id": "h016",
+    "category": "humor",
+    "phases": "*",
+    "tone": 25,
+    "short": false,
+    "text": "Nobody fails for lack of a motivational quote."
+  },
+  {
+    "id": "h017",
+    "category": "humor",
+    "phases": "*",
+    "tone": 45,
+    "short": false,
+    "text": "The wrong answer you talked yourself into was very confident."
+  },
+  {
+    "id": "h018",
+    "category": "humor",
+    "phases": "*",
+    "tone": 35,
+    "short": false,
+    "text": "Another resource is sometimes avoidance with a receipt."
+  },
+  {
+    "id": "h019",
+    "category": "humor",
+    "phases": "*",
+    "tone": 55,
+    "short": false,
+    "text": "Your specialty will not be impressed that you studied while exhausted."
+  },
+  {
+    "id": "h020",
+    "category": "humor",
+    "phases": "*",
+    "tone": 40,
+    "short": false,
+    "text": "The algorithm does not become clearer if you stare at it angrily."
+  },
+  {
+    "id": "h021",
+    "category": "humor",
+    "phases": "*",
+    "tone": 20,
+    "short": false,
+    "text": "Rewriting notes in nicer handwriting is stationery."
+  },
+  {
+    "id": "h022",
+    "category": "humor",
+    "phases": "*",
+    "tone": 65,
+    "short": true,
+    "text": "Close the extra tabs."
+  },
+  {
+    "id": "h023",
+    "category": "humor",
+    "phases": "*",
+    "tone": 30,
+    "short": false,
+    "text": "You cannot annotate your way out of a fact you cannot say."
+  },
+  {
+    "id": "h024",
+    "category": "humor",
+    "phases": "*",
+    "tone": 50,
+    "short": false,
+    "text": "A sixth pass through the same page is a hobby."
+  },
+  {
+    "id": "h025",
+    "category": "humor",
+    "phases": "*",
+    "tone": 40,
+    "short": false,
+    "text": "The bank does not offer partial credit for having meant to review it."
+  },
+  {
+    "id": "h026",
+    "category": "humor",
+    "phases": "*",
+    "tone": 25,
+    "short": false,
+    "text": "Owning the PDF and knowing the PDF are different estates."
+  },
+  {
+    "id": "h027",
+    "category": "humor",
+    "phases": "*",
+    "tone": 55,
+    "short": false,
+    "text": "Your future self called. They are also not going to do this block."
+  },
+  {
+    "id": "h028",
+    "category": "humor",
+    "phases": "*",
+    "tone": 35,
+    "short": false,
+    "text": "If the plan needs a speech, the plan is too vague."
+  },
+  {
+    "id": "h029",
+    "category": "humor",
+    "phases": "*",
+    "tone": 45,
+    "short": false,
+    "text": "The question did not become fair while you were annoyed at it."
+  },
+  {
+    "id": "h030",
+    "category": "humor",
+    "phases": "*",
+    "tone": 15,
+    "short": false,
+    "text": "There is no secret resource that makes retrieval unnecessary. People keep checking."
+  },
+  {
+    "id": "h031",
+    "category": "humor",
+    "phases": "*",
+    "tone": 60,
+    "short": false,
+    "text": "Highlighting the entire paragraph is a color choice."
+  },
+  {
+    "id": "h032",
+    "category": "humor",
+    "phases": "*",
+    "tone": 40,
+    "short": false,
+    "text": "The timer does not care that this one was interesting."
+  },
+  {
+    "id": "h033",
+    "category": "humor",
+    "phases": "*",
+    "tone": 30,
+    "short": false,
+    "text": "You are allowed to dislike the question and still answer it."
+  },
+  {
+    "id": "h034",
+    "category": "humor",
+    "phases": "*",
+    "tone": 50,
+    "short": false,
+    "text": "Buying highlighters is not a study method, even the good ones."
+  },
+  {
+    "id": "h035",
+    "category": "humor",
+    "phases": "*",
+    "tone": 25,
+    "short": false,
+    "text": "The explanation is not optional reading for the questions you happened to get right by accident."
+  },
+  {
+    "id": "h036",
+    "category": "humor",
+    "phases": "*",
+    "tone": 70,
+    "short": true,
+    "text": "Read the explanation. Yes, that one."
+  },
+  {
+    "id": "h037",
+    "category": "humor",
+    "phases": "*",
+    "tone": 45,
+    "short": false,
+    "text": "A new study system on a Tuesday night is usually just a new way to start over."
+  },
+  {
+    "id": "h038",
+    "category": "humor",
+    "phases": "*",
+    "tone": 35,
+    "short": false,
+    "text": "The score will not include a section on how many hours you felt you studied."
+  },
+  {
+    "id": "h039",
+    "category": "humor",
+    "phases": "*",
+    "tone": 55,
+    "short": false,
+    "text": "Staring is not a form of active recall, despite the effort in the eyes."
+  },
+  {
+    "id": "h040",
+    "category": "humor",
+    "phases": "*",
+    "tone": 20,
+    "short": false,
+    "text": "Nobody becomes an attending by collecting unread files."
+  },
+  {
+    "id": "h041",
+    "category": "humor",
+    "phases": "*",
+    "tone": 40,
+    "short": false,
+    "text": "The rare zebra can wait. The common horse is the one writing the question."
+  },
+  {
+    "id": "h042",
+    "category": "humor",
+    "phases": "*",
+    "tone": 30,
+    "short": false,
+    "text": "You do not get points for suffering visibly. The quiet correct answer spends the same."
+  },
+  {
+    "id": "h043",
+    "category": "humor",
+    "phases": "*",
+    "tone": 35,
+    "short": false,
+    "text": "The new notebook is handsome. It does not know cardiology."
+  },
+  {
+    "id": "h044",
+    "category": "humor",
+    "phases": "*",
+    "tone": 50,
+    "short": false,
+    "text": "Refreshing the schedule is not the same as doing the first item on it."
+  },
+  {
+    "id": "h045",
+    "category": "humor",
+    "phases": "*",
+    "tone": 25,
+    "short": false,
+    "text": "Anki does not miss you. It will still be there after you eat."
+  },
+  {
+    "id": "h046",
+    "category": "humor",
+    "phases": "*",
+    "tone": 45,
+    "short": false,
+    "text": "You cannot negotiate with a lab value."
+  },
+  {
+    "id": "h047",
+    "category": "humor",
+    "phases": "*",
+    "tone": 60,
+    "short": true,
+    "text": "Open the bank. The PDF can wait."
+  },
+  {
+    "id": "h048",
+    "category": "humor",
+    "phases": "*",
+    "tone": 30,
+    "short": false,
+    "text": "A color-coded spreadsheet of your plans is still a spreadsheet."
+  },
+  {
+    "id": "h049",
+    "category": "humor",
+    "phases": "*",
+    "tone": 40,
+    "short": false,
+    "text": "The question was not written to admire your differential."
+  },
+  {
+    "id": "h050",
+    "category": "humor",
+    "phases": "*",
+    "tone": 20,
+    "short": false,
+    "text": "Buying another qbank tonight will not finish the one you already paid for."
+  },
+  {
+    "id": "h051",
+    "category": "humor",
+    "phases": "*",
+    "tone": 55,
+    "short": false,
+    "text": "Your highlighter has been working very hard. You, less so."
+  },
+  {
+    "id": "h052",
+    "category": "humor",
+    "phases": "*",
+    "tone": 35,
+    "short": false,
+    "text": "The group chat is not a spaced-repetition algorithm."
+  },
+  {
+    "id": "h053",
+    "category": "humor",
+    "phases": "*",
+    "tone": 70,
+    "short": true,
+    "text": "Phone down. Ten questions."
+  },
+  {
+    "id": "h054",
+    "category": "humor",
+    "phases": "*",
+    "tone": 25,
+    "short": false,
+    "text": "There is no award for the most tragic study setup."
+  },
+  {
+    "id": "x001",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 40,
+    "short": false,
+    "text": "One timed block of forty. Then every miss, with the objective named.",
+    "exams": [
+      "usmle-step1",
+      "usmle-step2",
+      "usmle-step3"
+    ],
+    "library": "exam-specific"
+  },
+  {
+    "id": "x002",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 25,
+    "short": false,
+    "text": "Read the last line of the stem if you stall, then go back through the story. Do not skip the history.",
+    "exams": [
+      "usmle-step1",
+      "usmle-step2"
+    ],
+    "library": "exam-specific"
+  },
+  {
+    "id": "x003",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 55,
+    "short": false,
+    "text": "Biostatistics and ethics still appear. Ten of them today, so they are not a late surprise.",
+    "exams": [
+      "usmle-step1",
+      "usmle-step2",
+      "usmle-step3"
+    ],
+    "library": "exam-specific"
+  },
+  {
+    "id": "x004",
+    "category": "tactical",
+    "phases": "consolidate,simulation",
+    "tone": 45,
+    "short": false,
+    "text": "Do not add a second question bank this month. Finish the passes you started.",
+    "exams": [
+      "usmle-step1",
+      "usmle-step2"
+    ],
+    "library": "exam-specific"
+  },
+  {
+    "id": "x005",
+    "category": "tactical",
+    "phases": "simulation",
+    "tone": 35,
+    "short": false,
+    "text": "Treat a practice form as a measurement. Review the misses before you look at the scaled number twice.",
+    "exams": [
+      "usmle-step1",
+      "usmle-step2",
+      "usmle-step3"
+    ],
+    "library": "exam-specific"
+  },
+  {
+    "id": "x006",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 70,
+    "short": true,
+    "text": "Forty on the clock. Then the misses. No second bank.",
+    "exams": [
+      "usmle-step2"
+    ],
+    "library": "exam-specific"
+  },
+  {
+    "id": "x007",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 30,
+    "short": false,
+    "text": "Next step in management, not the most interesting diagnosis. Answer the question that was asked.",
+    "exams": [
+      "usmle-step2",
+      "usmle-step3"
+    ],
+    "library": "exam-specific"
+  },
+  {
+    "id": "x008",
+    "category": "tactical",
+    "phases": "final",
+    "tone": 50,
+    "short": true,
+    "text": "No new bank. Error list and sleep.",
+    "exams": [
+      "usmle-step1",
+      "usmle-step2",
+      "usmle-step3"
+    ],
+    "library": "exam-specific"
+  },
+  {
+    "id": "x009",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 20,
+    "short": false,
+    "text": "If two answers are both plausible, pick the one that changes management first.",
+    "exams": [
+      "usmle-step2",
+      "usmle-step3"
+    ],
+    "library": "exam-specific"
+  },
+  {
+    "id": "x010",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 60,
+    "short": false,
+    "text": "Drug ads and abstracts: identify the flaw in the design before you trust the conclusion.",
+    "exams": [
+      "usmle-step1",
+      "usmle-step2",
+      "usmle-step3"
+    ],
+    "library": "exam-specific"
+  },
+  {
+    "id": "x011",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 40,
+    "short": false,
+    "text": "Step 1 still rewards the mechanism. Say the pathway before you look.",
+    "exams": [
+      "usmle-step1"
+    ],
+    "library": "exam-specific"
+  },
+  {
+    "id": "x012",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 35,
+    "short": false,
+    "text": "For Step 3, the next order is the answer more often than the rare name.",
+    "exams": [
+      "usmle-step3"
+    ],
+    "library": "exam-specific"
+  },
+  {
+    "id": "x013",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 25,
+    "short": false,
+    "text": "One best answer. Commit to the guideline, not the interesting zebra.",
+    "exams": [
+      "plab"
+    ],
+    "library": "exam-specific"
+  },
+  {
+    "id": "x014",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 45,
+    "short": false,
+    "text": "PLAB time per stem is short. Practice the pace, not only the content.",
+    "exams": [
+      "plab"
+    ],
+    "library": "exam-specific"
+  },
+  {
+    "id": "x015",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 55,
+    "short": false,
+    "text": "Ask what the next step is in this NHS context, not what the textbook chapter was titled.",
+    "exams": [
+      "plab"
+    ],
+    "library": "exam-specific"
+  },
+  {
+    "id": "x016",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 30,
+    "short": false,
+    "text": "Safety and the first action beat a clever diagnosis you cannot act on yet.",
+    "exams": [
+      "plab"
+    ],
+    "library": "exam-specific"
+  },
+  {
+    "id": "x017",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 70,
+    "short": true,
+    "text": "Next step. Not the zebra. Commit.",
+    "exams": [
+      "plab"
+    ],
+    "library": "exam-specific"
+  },
+  {
+    "id": "x018",
+    "category": "tactical",
+    "phases": "simulation",
+    "tone": 40,
+    "short": false,
+    "text": "Run a set at exam pace. If you are still reading when the time is gone, the content was not the only issue.",
+    "exams": [
+      "plab"
+    ],
+    "library": "exam-specific"
+  },
+  {
+    "id": "x019",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 20,
+    "short": false,
+    "text": "Guidelines you will be expected to follow: be able to say the first action without looking.",
+    "exams": [
+      "plab"
+    ],
+    "library": "exam-specific"
+  },
+  {
+    "id": "x020",
+    "category": "tactical",
+    "phases": "final",
+    "tone": 50,
+    "short": true,
+    "text": "Light review of next steps. Sleep. No new bank.",
+    "exams": [
+      "plab"
+    ],
+    "library": "exam-specific"
+  },
+  {
+    "id": "x021",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 35,
+    "short": false,
+    "text": "One subject block, then ten mixed. Recall the fact. Do not reread the list.",
+    "exams": [
+      "neet-pg"
+    ],
+    "library": "exam-specific"
+  },
+  {
+    "id": "x022",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 45,
+    "short": false,
+    "text": "Cover the caption and name the image before you look.",
+    "exams": [
+      "neet-pg"
+    ],
+    "library": "exam-specific"
+  },
+  {
+    "id": "x023",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 25,
+    "short": false,
+    "text": "Previous-year patterns are a map, not a script to memorize blindly.",
+    "exams": [
+      "neet-pg"
+    ],
+    "library": "exam-specific"
+  },
+  {
+    "id": "x024",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 55,
+    "short": false,
+    "text": "High-yield is a filter, not a permission to skip the thing you keep missing.",
+    "exams": [
+      "neet-pg"
+    ],
+    "library": "exam-specific"
+  },
+  {
+    "id": "x025",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 70,
+    "short": true,
+    "text": "Image first, caption second. Name it.",
+    "exams": [
+      "neet-pg"
+    ],
+    "library": "exam-specific"
+  },
+  {
+    "id": "x026",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 30,
+    "short": false,
+    "text": "A short mixed set after a single subject. The exam will not stay in one chapter.",
+    "exams": [
+      "neet-pg"
+    ],
+    "library": "exam-specific"
+  },
+  {
+    "id": "x027",
+    "category": "tactical",
+    "phases": "final",
+    "tone": 40,
+    "short": true,
+    "text": "Revision of misses only. No new subject tonight.",
+    "exams": [
+      "neet-pg"
+    ],
+    "library": "exam-specific"
+  },
+  {
+    "id": "x028",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 20,
+    "short": false,
+    "text": "Write the one-line fact you confuse with its neighbor. That pair is worth more than a new chapter.",
+    "exams": [
+      "neet-pg"
+    ],
+    "library": "exam-specific"
+  },
+  {
+    "id": "x029",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 40,
+    "short": false,
+    "text": "The next step in management, said plainly. Not the rarest diagnosis on the list.",
+    "exams": [
+      "mrcp"
+    ],
+    "library": "exam-specific"
+  },
+  {
+    "id": "x030",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 25,
+    "short": false,
+    "text": "Investigations: the one that changes what you do, not the longest panel.",
+    "exams": [
+      "mrcp"
+    ],
+    "library": "exam-specific"
+  },
+  {
+    "id": "x031",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 55,
+    "short": false,
+    "text": "Read the stem for the decision. MRCP is often asking what you do on this ward round.",
+    "exams": [
+      "mrcp"
+    ],
+    "library": "exam-specific"
+  },
+  {
+    "id": "x032",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 70,
+    "short": true,
+    "text": "What do you do next. Say it before you look.",
+    "exams": [
+      "mrcp"
+    ],
+    "library": "exam-specific"
+  },
+  {
+    "id": "x033",
+    "category": "tactical",
+    "phases": "simulation",
+    "tone": 35,
+    "short": false,
+    "text": "Timed singles, then the explanation. Pace is part of the paper.",
+    "exams": [
+      "mrcp"
+    ],
+    "library": "exam-specific"
+  },
+  {
+    "id": "x034",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 40,
+    "short": false,
+    "text": "One timed block, then the objectives you missed. Do not open a second bank to avoid the review.",
+    "exams": [
+      "usmle-step1",
+      "usmle-step2",
+      "usmle-step3"
+    ],
+    "library": "exam-specific"
+  },
+  {
+    "id": "x035",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 55,
+    "short": false,
+    "text": "CCS and the next order: decide what you would actually write, then check.",
+    "exams": [
+      "usmle-step3"
+    ],
+    "library": "exam-specific"
+  },
+  {
+    "id": "x036",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 30,
+    "short": false,
+    "text": "Abstracts: name the bias before you believe the last sentence.",
+    "exams": [
+      "usmle-step1",
+      "usmle-step2",
+      "usmle-step3"
+    ],
+    "library": "exam-specific"
+  },
+  {
+    "id": "x037",
+    "category": "tactical",
+    "phases": "final",
+    "tone": 60,
+    "short": true,
+    "text": "Error list. Sleep. No new resource.",
+    "exams": [
+      "usmle-step1",
+      "usmle-step2",
+      "usmle-step3"
+    ],
+    "library": "exam-specific"
+  },
+  {
+    "id": "x038",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 35,
+    "short": false,
+    "text": "NICE and the first action. Say it, then look.",
+    "exams": [
+      "plab"
+    ],
+    "library": "exam-specific"
+  },
+  {
+    "id": "x039",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 50,
+    "short": false,
+    "text": "Data interpretation under time. Practice the pace on a short set today.",
+    "exams": [
+      "plab"
+    ],
+    "library": "exam-specific"
+  },
+  {
+    "id": "x040",
+    "category": "tactical",
+    "phases": "simulation",
+    "tone": 45,
+    "short": false,
+    "text": "A mock at the real sitting length. Review the same day.",
+    "exams": [
+      "plab"
+    ],
+    "library": "exam-specific"
+  },
+  {
+    "id": "x041",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 25,
+    "short": false,
+    "text": "One subject, then a mixed set of twenty. The paper will not stay in one subject.",
+    "exams": [
+      "neet-pg"
+    ],
+    "library": "exam-specific"
+  },
+  {
+    "id": "x042",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 40,
+    "short": false,
+    "text": "Images: diagnosis before the caption, every time.",
+    "exams": [
+      "neet-pg"
+    ],
+    "library": "exam-specific"
+  },
+  {
+    "id": "x043",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 65,
+    "short": true,
+    "text": "Recall the list. Do not reread it.",
+    "exams": [
+      "neet-pg"
+    ],
+    "library": "exam-specific"
+  },
+  {
+    "id": "x044",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 30,
+    "short": false,
+    "text": "Part 1 still wants the mechanism you can say, not the one you recognize.",
+    "exams": [
+      "mrcp"
+    ],
+    "library": "exam-specific"
+  },
+  {
+    "id": "x045",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 45,
+    "short": false,
+    "text": "Best of five: commit to the single best next step, not the longest explanation.",
+    "exams": [
+      "mrcp"
+    ],
+    "library": "exam-specific"
+  },
+  {
+    "id": "x046",
+    "category": "tactical",
+    "phases": "simulation",
+    "tone": 35,
+    "short": false,
+    "text": "A paper under time. Then the questions you would still miss tomorrow.",
+    "exams": [
+      "mrcp"
+    ],
+    "library": "exam-specific"
+  },
+  {
+    "id": "x047",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 20,
+    "short": false,
+    "text": "Name the exam's format out loud: how many items, how long, what a pass requires. Then do a set that resembles it.",
+    "exams": [
+      "other"
+    ],
+    "library": "exam-specific"
+  },
+  {
+    "id": "x048",
+    "category": "tactical",
+    "phases": "*",
+    "tone": 50,
+    "short": true,
+    "text": "Match today's work to the actual paper, not to a video.",
+    "exams": [
+      "other"
+    ],
+    "library": "exam-specific"
+  }
+]
