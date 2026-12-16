@@ -10,7 +10,7 @@ export default defineConfig({
     outDir: "dist/android",
     emptyOutDir: true,
     rollupOptions: {
-      input: resolve("capacitor-web/index.html"),
+      input: { index: resolve("capacitor-web/index.html") },
     },
   },
   plugins: [tailwindcss(), react()],
