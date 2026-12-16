@@ -5,6 +5,7 @@ on:
     paths:
       - "meridian-message-bank-updated.zip"
       - ".github/workflows/import-meridian.yml"
+      - "README.md"
   workflow_dispatch:
 
 permissions:
