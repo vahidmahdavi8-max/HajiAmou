@@ -1,0 +1,97 @@
+name: Import Meridian and build APK
+
+on:
+  push:
+    paths:
+      - "meridian-message-bank-updated.zip"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: import-meridian
+  cancel-in-progress: false
+
+jobs:
+  import-and-build:
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, 'meridian-message-bank-updated.zip') || github.event_name == 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+
+      - name: Extract and replace repository with Meridian
+        shell: bash
+        run: |
+          test -f meridian-message-bank-updated.zip || { echo "Upload meridian-message-bank-updated.zip to the repository root first."; exit 1; }
+          python - <<'PY'
+          from pathlib import Path
+          from zipfile import ZipFile
+          import shutil
+          archive = Path("meridian-message-bank-updated.zip")
+          target = Path("/tmp/meridian-import")
+          shutil.rmtree(target, ignore_errors=True)
+          target.mkdir(parents=True)
+          with ZipFile(archive) as z:
+              for item in z.infolist():
+                  p = Path(item.filename)
+                  if p.is_absolute() or ".." in p.parts:
+                      raise SystemExit(f"Unsafe archive path: {item.filename}")
+              z.extractall(target)
+          if not (target / "package.json").is_file() or not (target / "android/app/build.gradle").is_file():
+              raise SystemExit("The uploaded ZIP does not contain the expected Meridian project root.")
+          PY
+          rm -f /tmp/meridian-import/android/keystore.properties
+          rm -f /tmp/meridian-import/android/keystore/meridian-release.jks
+          rm -f /tmp/meridian-import/android/local.properties
+          printf '\n# Local Android signing and SDK files\n*.jks\n*.keystore\nkeystore.properties\nlocal.properties\n' >> /tmp/meridian-import/android/.gitignore
+          rsync -a --delete --exclude='/.git/' --exclude='/.github/workflows/import-meridian.yml' /tmp/meridian-import/ ./
+          rm -f meridian-message-bank-updated.zip
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if ! git diff --cached --quiet; then
+            git commit -m "Replace Pasture with Meridian Android app"
+            git push
+          fi
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Type-check
+        run: npm run typecheck
+
+      - name: Run tests
+        run: npm test
+
+      - name: Sync Capacitor Android project
+        run: npm run cap:sync
+
+      - name: Build installable debug APK
+        run: chmod +x android/gradlew && cd android && ./gradlew assembleDebug
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: Meridian-debug-APK
+          path: android/app/build/outputs/apk/debug/app-debug.apk
+          if-no-files-found: error
+          retention-days: 30
