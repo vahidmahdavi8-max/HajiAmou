@@ -1,5 +1,6 @@
 name: Import Meridian and build APK
 # Triggered automatically after workflow maintenance updates.
+# Build gate runs Meridian-specific checks before packaging.
 
 on:
   push:
