@@ -48,7 +48,7 @@ jobs:
           rm -f /tmp/meridian-import/android/keystore/meridian-release.jks
           rm -f /tmp/meridian-import/android/local.properties
           printf '\n# Local Android signing and SDK files\n*.jks\n*.keystore\nkeystore.properties\nlocal.properties\n' >> /tmp/meridian-import/android/.gitignore
-          rsync -a --delete --exclude='/.git/' --exclude='/.github/workflows/import-meridian.yml' /tmp/meridian-import/ ./
+          rsync -a --delete --exclude='/.git/' --exclude='/.github/workflows/' /tmp/meridian-import/ ./
           rm -f meridian-message-bank-updated.zip
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
