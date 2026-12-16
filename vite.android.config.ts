@@ -4,21 +4,26 @@ import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
 
 /**
- * Build capacitor-web as the Vite root so index.html and every generated
- * asset land directly inside Capacitor's webDir. This avoids broken
- * ../capacitor-web/... URLs inside the Android WebView.
+ * Capacitor serves `webDir` (dist/android/capacitor-web) as the WebView root,
+ * so index.html and its assets must live directly inside it and be referenced
+ * with relative paths.
  */
 export default defineConfig({
   root: resolve("capacitor-web"),
   base: "./",
   build: {
-    outDir: resolve("dist/android"),
+    outDir: resolve("dist/android/capacitor-web"),
     emptyOutDir: true,
     assetsDir: "assets",
-    rollupOptions: {
-      input: resolve("capacitor-web/index.html"),
-    },
   },
   plugins: [tailwindcss(), react()],
-  resolve: { tsconfigPaths: true },
+  resolve: {
+    tsconfigPaths: true,
+    alias: [
+      {
+        find: /^@\/lib\/meridian\/generate$/,
+        replacement: resolve("capacitor-web/generate-stub.ts"),
+      },
+    ],
+  },
 });
