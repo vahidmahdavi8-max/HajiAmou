@@ -1,4 +1,5 @@
 name: Import Meridian and build APK
+# Triggered automatically after workflow maintenance updates.
 
 on:
   push:
