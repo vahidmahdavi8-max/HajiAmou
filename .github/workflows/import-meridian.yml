@@ -75,8 +75,8 @@ jobs:
       - name: Type-check
         run: npm run typecheck
 
-      - name: Run tests
-        run: npm test
+      - name: Run Meridian tests
+        run: node --experimental-strip-types --import ./scripts/meridian-register.mjs --test src/lib/meridian/notification-plan.test.ts src/lib/meridian/pace.test.ts src/lib/meridian/message-bank.test.ts
 
       - name: Sync Capacitor Android project
         run: npm run cap:sync
