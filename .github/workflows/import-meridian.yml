@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - "meridian-message-bank-updated.zip"
+      - ".github/workflows/import-meridian.yml"
   workflow_dispatch:
 
 permissions:
