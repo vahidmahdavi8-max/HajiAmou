@@ -10,6 +10,7 @@ on:
       - "README.md"
       - "vite.android.config.ts"
       - "capacitor.config.ts"
+      - "android/variables.gradle"
   workflow_dispatch:
 
 permissions:
