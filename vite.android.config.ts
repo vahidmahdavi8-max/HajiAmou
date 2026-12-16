@@ -3,12 +3,17 @@ import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
 
-/** Static bundle packaged inside the Android app. The TanStack server build stays on :8080 for preview. */
+/**
+ * The HTML entry lives under capacitor-web/, so keep every emitted JS/CSS
+ * asset under that same directory. Capacitor packages capacitor-web as the
+ * WebView document root.
+ */
 export default defineConfig({
-  base: "./",
+  base: "../",
   build: {
     outDir: "dist/android",
     emptyOutDir: true,
+    assetsDir: "capacitor-web/assets",
     rollupOptions: {
       input: { index: resolve("capacitor-web/index.html") },
     },
